@@ -1,0 +1,42 @@
+
+const THREE: any = await import((globalThis as any).Bun.resolveSync('three', process.argv[2] + '/mesh2hair'));
+import * as fs from 'node:fs';
+const R2 = process.argv[2], base = process.argv[3], outp = process.argv[4];
+const cards = Number(process.argv[5] || 300);
+const { Mesh2HairPipeline } = await import(R2 + '/mesh2hair/Mesh2HairPipeline.ts');
+const { createDefaultPipelineConfig } = await import(R2 + '/mesh2hair/presets.ts');
+const meta = JSON.parse(fs.readFileSync(base + '_meta.json', 'utf8'));
+const rd = (p: string, T: any) => { const b = fs.readFileSync(p); return new T(b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength)); };
+const pos = rd(base + '_pos.f32', Float32Array), uv = rd(base + '_uv.f32', Float32Array), idx = rd(base + '_idx.u32', Uint32Array);
+const rgb = fs.readFileSync(base + '_tex.rgb');
+const g = new THREE.BufferGeometry();
+g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+g.setIndex(new THREE.BufferAttribute(idx, 1)); g.computeVertexNormals();
+const tex = new THREE.Texture(); (tex as any).image = { data: new Uint8Array(rgb.buffer, rgb.byteOffset, rgb.byteLength), width: meta.tw, height: meta.th }; tex.flipY = false;
+const mesh = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map: tex })); mesh.name = 'bust';
+const root = new THREE.Group(); root.add(mesh); root.updateMatrixWorld(true);
+const cfg = createDefaultPipelineConfig();
+cfg.segmentation.hairstyleType = (process.argv[6] || 'shortMedium') as any; cfg.segmentation.characterArchetype = 'male' as any; cfg.segmentation.facialHairMode = 'none' as any; cfg.segmentation.enableEyebrows = 'off' as any;
+cfg.segmentation.enableMustache = 'off' as any; cfg.segmentation.enableBeard = 'off' as any; cfg.segmentation.enableStubble = 'off' as any;
+const t0 = Date.now();
+const p = new Mesh2HairPipeline(); p.setSource(root, 'office');
+const out = p.run(cfg);
+const s = p.strands;
+const sfc: any = p.getSurface();
+const rp = sfc.rawPositions, wp = sfc.weldedPositions;
+fs.writeFileSync(outp + '_norm.json', JSON.stringify({ scale: sfc.normalizationScale, offset: Array.from(sfc.normalizationOffset), center: [sfc.center.x, sfc.center.y, sfc.center.z], raw0: Array.from(rp.slice(0, 9)), bmin: [sfc.boundsMin.x, sfc.boundsMin.y, sfc.boundsMin.z], bmax: [sfc.boundsMax.x, sfc.boundsMax.y, sfc.boundsMax.z] }));
+console.log('SEM', JSON.stringify({ h: (p.getVolume() as any)?.semantics?.resolvedHairstyle, z: (p.getVolume() as any)?.zoneTriangleCounts }));
+console.log('M2H run ms', Date.now() - t0, 'strands', s?.strandCount, 'pps', s?.pointsPerStrand, 'method', s?.resolvedGenerationMethod, 'groups', s && Array.from(new Set(s.strandGroupIds)).join(','), 'guides', s && s.strandGuideFlags.reduce((a: number, b: number) => a + b, 0));
+console.log('frame', JSON.stringify((p as any).getUnfittedSourceMeshFrame?.()));
+const res = p.exportHairCardsGlbBytes({ geoConfig: cfg.geometry, hairCardsConfig: { targetCardCount: cards, atlasSize: 2048 } });
+fs.writeFileSync(outp + '_cards.glb', res.glbBytes);
+fs.writeFileSync(outp + '_cards_color.png', res.atlases.colorAlphaPng);
+console.log('cards', JSON.stringify(res.metrics));
+// strands + guides (source-mesh frame through the export payload) for our own Blender/engine use
+const pay = p.buildUnifiedExportPayload(cfg.geometry);
+fs.writeFileSync(outp + '_payload_keys.json', JSON.stringify(Object.keys(pay || {})));
+const dump: any = { strandCount: s.strandCount, pps: s.pointsPerStrand, groups: Array.from(s.strandGroupIds), guides: Array.from(s.strandGuideFlags) };
+fs.writeFileSync(outp + '_strands.json', JSON.stringify(dump));
+fs.writeFileSync(outp + '_strands_pos.f32', Buffer.from(s.positions.buffer));
+fs.writeFileSync(outp + '_strands_col.f32', Buffer.from(s.colors.buffer));
+if (out?.mannequinGeometry) { const mp = out.mannequinGeometry.getAttribute('position'); console.log('mannequin verts', mp?.count); }

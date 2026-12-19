@@ -1,0 +1,664 @@
+{
+ "note": "Extras built with Humanoit (github.com/azakhary/humanoit). Body targets: 0 height cm, 27 fat, 28 masculine(-)/feminine(+), 29 muscularity. Each identity is exported twice: civilian and turned (zombie).",
+ "characters": [
+  {
+   "id": "k_m_student",
+   "label": "Korean man, 20s student",
+   "sex": "m",
+   "origin": "korean",
+   "age": 22,
+   "h": 177,
+   "fat": -0.9,
+   "musc": -0.3,
+   "hair": "crop",
+   "hairColor": "#14100e",
+   "wear": [
+    "Washed hoodie",
+    "Cargo jeans",
+    "Canvas high-tops"
+   ],
+   "dye": {
+    "hoodie": "#7b7f86",
+    "cargo": "#33415f"
+   },
+   "masc": -1.3,
+   "face": [
+    "long",
+    "bigear",
+    "thinlip"
+   ]
+  },
+  {
+   "id": "k_m_office",
+   "label": "Korean man, 30s office worker",
+   "sex": "m",
+   "origin": "korean",
+   "age": 34,
+   "h": 171,
+   "fat": 0.9,
+   "musc": -0.5,
+   "hair": "crop",
+   "hairColor": "#120f0e",
+   "wear": [
+    "Slouch knit",
+    "Cargo jeans",
+    "Lace-up boots",
+    "Black frames"
+   ],
+   "dye": {
+    "knitCrew": "#27324a",
+    "cargo": "#2b2c30"
+   },
+   "masc": -1.4,
+   "face": [
+    "round",
+    "smalleye",
+    "flatnose"
+   ]
+  },
+  {
+   "id": "k_m_rider",
+   "label": "Korean man, 30s delivery rider",
+   "sex": "m",
+   "origin": "korean",
+   "age": 31,
+   "h": 168,
+   "fat": -0.4,
+   "musc": 1,
+   "hair": "none",
+   "hairColor": "#14100e",
+   "wear": [
+    "Black long sleeve",
+    "Onyx moto jacket",
+    "Cargo jeans",
+    "Lace-up boots",
+    "Ribbed beanie"
+   ],
+   "dye": {
+    "cargo": "#5a5442",
+    "beanie": "#3a3d42"
+   },
+   "masc": -1.7,
+   "face": [
+    "bony",
+    "heavybrow",
+    "strongchin"
+   ]
+  },
+  {
+   "id": "k_m_ajusshi",
+   "label": "Korean man, 50s",
+   "sex": "m",
+   "origin": "korean",
+   "age": 55,
+   "h": 167,
+   "fat": 1.7,
+   "musc": 0.1,
+   "hair": "crop",
+   "hairColor": "#3b3836",
+   "wear": [
+    "Black long sleeve",
+    "Plum flannel",
+    "Cargo jeans",
+    "Lace-up boots"
+   ],
+   "dye": {
+    "cargo": "#2a2a2e",
+    "longTee": "#d8d4cc"
+   },
+   "masc": -1.5,
+   "face": [
+    "square",
+    "droopeye",
+    "widemouth"
+   ]
+  },
+  {
+   "id": "k_m_elder",
+   "label": "Korean man, 70s",
+   "sex": "m",
+   "origin": "korean",
+   "age": 72,
+   "h": 162,
+   "fat": -1,
+   "musc": -1.3,
+   "hair": "crop",
+   "hairColor": "#b9b6b0",
+   "wear": [
+    "Slouch knit",
+    "Cargo jeans",
+    "Canvas high-tops"
+   ],
+   "dye": {
+    "knitCrew": "#9c8a6c",
+    "cargo": "#4a3f36",
+    "highTops": "#3a3a3a"
+   },
+   "masc": -1.2,
+   "face": [
+    "long",
+    "bignose",
+    "weakchin"
+   ]
+  },
+  {
+   "id": "k_m_teen",
+   "label": "Korean boy, high-school age",
+   "sex": "m",
+   "origin": "korean",
+   "age": 17,
+   "h": 165,
+   "fat": -1.5,
+   "musc": -0.9,
+   "hair": "crop",
+   "hairColor": "#15110f",
+   "wear": [
+    "Tour tee",
+    "Cargo jeans",
+    "Canvas high-tops"
+   ],
+   "dye": {
+    "cargo": "#1e1f23"
+   },
+   "masc": -1,
+   "face": [
+    "soft",
+    "bigeye",
+    "bigear"
+   ]
+  },
+  {
+   "id": "k_m_gym",
+   "label": "Korean man, 20s, athletic",
+   "sex": "m",
+   "origin": "korean",
+   "age": 27,
+   "h": 182,
+   "fat": -0.7,
+   "musc": 2,
+   "hair": "crop",
+   "hairColor": "#120f0e",
+   "wear": [
+    "Black long sleeve",
+    "Cargo jeans",
+    "Canvas high-tops"
+   ],
+   "dye": {
+    "cargo": "#6d7076"
+   },
+   "masc": -2,
+   "face": [
+    "square",
+    "heavybrow",
+    "thinlip"
+   ]
+  },
+  {
+   "id": "k_m_heavy",
+   "label": "Korean man, 30s, heavy build",
+   "sex": "m",
+   "origin": "korean",
+   "age": 38,
+   "h": 176,
+   "fat": 2.4,
+   "musc": 0.3,
+   "hair": "crop",
+   "hairColor": "#14100e",
+   "wear": [
+    "Washed hoodie",
+    "Cargo jeans",
+    "Canvas high-tops",
+    "Black frames"
+   ],
+   "dye": {
+    "hoodie": "#1f2b45",
+    "cargo": "#3a3b40"
+   },
+   "masc": -1.5,
+   "face": [
+    "round",
+    "flatnose",
+    "fulllip"
+   ]
+  },
+  {
+   "id": "k_m_worker",
+   "label": "Korean man, 40s labourer",
+   "sex": "m",
+   "origin": "korean",
+   "age": 46,
+   "h": 173,
+   "fat": 0.4,
+   "musc": 1.5,
+   "hair": "none",
+   "hairColor": "#14100e",
+   "wear": [
+    "Washed hoodie",
+    "Cargo jeans",
+    "Lace-up boots",
+    "Ribbed beanie"
+   ],
+   "dye": {
+    "hoodie": "#4c5238",
+    "cargo": "#4b4638",
+    "beanie": "#1f1f22"
+   },
+   "masc": -1.8,
+   "face": [
+    "bony",
+    "smalleye",
+    "bignose"
+   ]
+  },
+  {
+   "id": "f_m_sea_worker",
+   "label": "Southeast Asian man, migrant worker",
+   "sex": "m",
+   "origin": "sea",
+   "age": 29,
+   "h": 163,
+   "fat": -0.6,
+   "musc": 0.9,
+   "hair": "crop",
+   "hairColor": "#0e0c0b",
+   "wear": [
+    "Black long sleeve",
+    "Plum flannel",
+    "Cargo jeans",
+    "Lace-up boots"
+   ],
+   "dye": {
+    "cargo": "#3c4658"
+   },
+   "masc": -1.5,
+   "face": [
+    "heart",
+    "widemouth",
+    "bigeye"
+   ]
+  },
+  {
+   "id": "f_m_white_tourist",
+   "label": "White man, tourist",
+   "sex": "m",
+   "origin": "white",
+   "age": 33,
+   "h": 189,
+   "fat": 0.7,
+   "musc": 0.2,
+   "hair": "crop",
+   "hairColor": "#6b4a2e",
+   "wear": [
+    "Tour tee",
+    "Cargo jeans",
+    "Canvas high-tops"
+   ],
+   "dye": {
+    "tourTee": "#8a2f2f",
+    "cargo": "#8b7b5e"
+   },
+   "masc": -1.6,
+   "face": [
+    "long",
+    "bignose",
+    "strongchin"
+   ]
+  },
+  {
+   "id": "f_m_black_teacher",
+   "label": "Black man, English teacher",
+   "sex": "m",
+   "origin": "black",
+   "age": 36,
+   "h": 185,
+   "fat": -0.4,
+   "musc": 1.3,
+   "hair": "crop",
+   "hairColor": "#0b0a09",
+   "wear": [
+    "Slouch knit",
+    "Cargo jeans",
+    "Lace-up boots"
+   ],
+   "dye": {
+    "knitCrew": "#b08a2e",
+    "cargo": "#26272b"
+   },
+   "masc": -1.8,
+   "face": [
+    "oval",
+    "fulllip",
+    "heavybrow"
+   ]
+  },
+  {
+   "id": "k_f_office",
+   "label": "Korean woman, 20s office worker",
+   "sex": "f",
+   "origin": "korean",
+   "age": 27,
+   "h": 163,
+   "fat": -0.6,
+   "musc": -0.3,
+   "hair": "bun",
+   "hairColor": "#17110f",
+   "wear": [
+    "Sheer tights",
+    "Knife-pleated skirt",
+    "Slouch knit",
+    "Lace-up boots"
+   ],
+   "dye": {
+    "knitCrew": "#e2d8c6",
+    "skirt": "#1f1f23"
+   },
+   "masc": 1.3,
+   "face": [
+    "heart",
+    "bigeye",
+    "thinlip"
+   ]
+  },
+  {
+   "id": "k_f_student",
+   "label": "Korean woman, university student",
+   "sex": "f",
+   "origin": "korean",
+   "age": 20,
+   "h": 157,
+   "fat": -1.1,
+   "musc": -0.6,
+   "hair": "studio",
+   "hairColor": "#15100e",
+   "wear": [
+    "Sheer tights",
+    "Heather plaid skirt",
+    "Washed hoodie",
+    "Canvas high-tops"
+   ],
+   "dye": {
+    "hoodie": "#d9b7b0"
+   },
+   "masc": 1,
+   "face": [
+    "soft",
+    "bigeye",
+    "weakchin"
+   ]
+  },
+  {
+   "id": "k_f_casual",
+   "label": "Korean woman, 30s casual",
+   "sex": "f",
+   "origin": "korean",
+   "age": 33,
+   "h": 168,
+   "fat": 0.3,
+   "musc": 0.1,
+   "hair": "bun",
+   "hairColor": "#2a1c16",
+   "wear": [
+    "Black long sleeve",
+    "Cargo jeans",
+    "Canvas high-tops"
+   ],
+   "dye": {
+    "longTee": "#e9e6e0",
+    "cargo": "#4a6388"
+   },
+   "masc": 1.5,
+   "face": [
+    "oval",
+    "smalleye",
+    "widemouth"
+   ]
+  },
+  {
+   "id": "k_f_ajumma",
+   "label": "Korean woman, 50s",
+   "sex": "f",
+   "origin": "korean",
+   "age": 56,
+   "h": 154,
+   "fat": 1.6,
+   "musc": -0.2,
+   "hair": "crop",
+   "hairColor": "#2a2422",
+   "wear": [
+    "Slouch knit",
+    "Cargo jeans",
+    "Canvas high-tops"
+   ],
+   "dye": {
+    "knitCrew": "#6b3f6a",
+    "cargo": "#222226",
+    "highTops": "#3a3a3a"
+   },
+   "masc": 1.6,
+   "face": [
+    "round",
+    "droopeye",
+    "flatnose"
+   ]
+  },
+  {
+   "id": "k_f_elder",
+   "label": "Korean woman, 70s",
+   "sex": "f",
+   "origin": "korean",
+   "age": 74,
+   "h": 149,
+   "fat": 0.6,
+   "musc": -1.3,
+   "hair": "bun",
+   "hairColor": "#c2bfba",
+   "wear": [
+    "Slouch knit",
+    "Cargo jeans",
+    "Canvas high-tops"
+   ],
+   "dye": {
+    "knitCrew": "#a89479",
+    "cargo": "#3d3632",
+    "highTops": "#3a3a3a"
+   },
+   "masc": 1.2,
+   "face": [
+    "long",
+    "droopeye",
+    "thinlip"
+   ]
+  },
+  {
+   "id": "k_f_date",
+   "label": "Korean woman, 20s, dress and shirt",
+   "sex": "f",
+   "origin": "korean",
+   "age": 24,
+   "h": 171,
+   "fat": -1.3,
+   "musc": -0.4,
+   "hair": "studio",
+   "hairColor": "#4a2f22",
+   "wear": [
+    "Sheer tights",
+    "Lace slip dress",
+    "Plum flannel",
+    "Double-buckle boots"
+   ],
+   "dye": {},
+   "masc": 1.7,
+   "face": [
+    "heart",
+    "fulllip",
+    "bignose"
+   ]
+  },
+  {
+   "id": "k_f_glasses",
+   "label": "Korean woman, 30s, glasses",
+   "sex": "f",
+   "origin": "korean",
+   "age": 36,
+   "h": 160,
+   "fat": 0.8,
+   "musc": -0.5,
+   "hair": "bun",
+   "hairColor": "#17110f",
+   "wear": [
+    "Sheer tights",
+    "Knife-pleated skirt",
+    "Foldover sweater",
+    "Lace-up boots",
+    "Black frames"
+   ],
+   "dye": {
+    "sweater": "#8d9096",
+    "skirt": "#27324a"
+   },
+   "masc": 1.4,
+   "face": [
+    "round",
+    "smalleye",
+    "weakchin"
+   ]
+  },
+  {
+   "id": "k_f_jogger",
+   "label": "Korean woman, 20s, athletic",
+   "sex": "f",
+   "origin": "korean",
+   "age": 26,
+   "h": 166,
+   "fat": -1,
+   "musc": 1.3,
+   "hair": "bun",
+   "hairColor": "#17110f",
+   "wear": [
+    "Sheer tights",
+    "Denim cutoffs",
+    "Washed hoodie",
+    "Canvas high-tops"
+   ],
+   "dye": {
+    "hoodie": "#9aa0a6"
+   },
+   "masc": 0.9,
+   "face": [
+    "bony",
+    "strongchin",
+    "widemouth"
+   ]
+  },
+  {
+   "id": "k_f_heavy",
+   "label": "Korean woman, 40s, heavy build",
+   "sex": "f",
+   "origin": "korean",
+   "age": 44,
+   "h": 161,
+   "fat": 2.3,
+   "musc": 0,
+   "hair": "crop",
+   "hairColor": "#17110f",
+   "wear": [
+    "Washed hoodie",
+    "Cargo jeans",
+    "Canvas high-tops"
+   ],
+   "dye": {
+    "hoodie": "#1c1c1f",
+    "cargo": "#30384a"
+   },
+   "masc": 1.8,
+   "face": [
+    "square",
+    "flatnose",
+    "fulllip"
+   ]
+  },
+  {
+   "id": "k_f_street",
+   "label": "Korean woman, 20s, street style",
+   "sex": "f",
+   "origin": "korean",
+   "age": 23,
+   "h": 173,
+   "fat": -0.5,
+   "musc": 0.3,
+   "hair": "none",
+   "hairColor": "#17110f",
+   "wear": [
+    "Sheer tights",
+    "Ink plaid skirt",
+    "Black long sleeve",
+    "Onyx moto jacket",
+    "Harness boots",
+    "Ribbed beanie"
+   ],
+   "dye": {
+    "beanie": "#7a2e2e"
+   },
+   "masc": 1.1,
+   "face": [
+    "long",
+    "smalleye",
+    "bigear"
+   ]
+  },
+  {
+   "id": "f_f_white_tourist",
+   "label": "White woman, tourist",
+   "sex": "f",
+   "origin": "white",
+   "age": 29,
+   "h": 175,
+   "fat": 0.9,
+   "musc": 0,
+   "hair": "studio",
+   "hairColor": "#b89a6a",
+   "wear": [
+    "Slouch knit",
+    "Cargo jeans",
+    "Canvas high-tops"
+   ],
+   "dye": {
+    "knitCrew": "#c9c2b2",
+    "cargo": "#5d7aa0"
+   },
+   "masc": 1.5,
+   "face": [
+    "square",
+    "bignose",
+    "bigeye"
+   ]
+  },
+  {
+   "id": "f_f_south_asian",
+   "label": "South Asian woman, student",
+   "sex": "f",
+   "origin": "south_asian",
+   "age": 25,
+   "h": 156,
+   "fat": 1.2,
+   "musc": -0.3,
+   "hair": "bun",
+   "hairColor": "#0e0b0a",
+   "wear": [
+    "Foldover sweater",
+    "Cargo jeans",
+    "Lace-up boots"
+   ],
+   "dye": {
+    "sweater": "#7a2a35",
+    "cargo": "#2a2b30"
+   },
+   "masc": 1.7,
+   "face": [
+    "soft",
+    "bignose",
+    "fulllip"
+   ]
+  }
+ ]
+}

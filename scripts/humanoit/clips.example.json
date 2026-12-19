@@ -1,0 +1,55 @@
+{
+ "civ_m": [
+  [
+   "idle",
+   "/path/to/male_clips.glb",
+   0
+  ],
+  [
+   "walk",
+   "/path/to/male_clips.glb",
+   1
+  ],
+  [
+   "run",
+   "/path/to/male_clips.glb",
+   2
+  ]
+ ],
+ "civ_f": [
+  [
+   "idle",
+   "/path/to/female_clips.glb",
+   0
+  ],
+  [
+   "walk",
+   "/path/to/female_clips.glb",
+   1
+  ]
+ ],
+ "zom_m": [
+  [
+   "shamble",
+   "/path/to/zombie_m.glb",
+   0
+  ],
+  [
+   "claw",
+   "/path/to/zombie_m.glb",
+   1
+  ]
+ ],
+ "zom_f": [
+  [
+   "shamble",
+   "/path/to/zombie_f.glb",
+   0
+  ],
+  [
+   "claw",
+   "/path/to/zombie_f.glb",
+   1
+  ]
+ ]
+}
